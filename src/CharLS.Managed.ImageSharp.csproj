@@ -52,14 +52,11 @@
 
   <Target Name="SignWindowsDlls" BeforeTargets="GenerateNuspec" Condition="'$(MSBuildRuntimeType)'=='Full'">
     <!-- Use TargetFrameworkVersion=v4.5 to sign with SHA256 -->
-    <Message Text="Signing CharLS.Managed.ImageSharp.dll (.NET 8.0)" />
-    <SignFile CertificateThumbprint="$(_CertificateThumbprint)" TimestampUrl="$(_TimestampUrl)" SigningTarget="$(OutputPath)..\$(Configuration)_net8.0\CharLS.Managed.ImageSharp.dll" TargetFrameworkVersion="v4.5" />
-
-    <Message Text="Signing CharLS.Managed.ImageSharp.dll (.NET 9.0)" />
-    <SignFile CertificateThumbprint="$(_CertificateThumbprint)" TimestampUrl="$(_TimestampUrl)" SigningTarget="$(OutputPath)..\$(Configuration)_net9.0\CharLS.Managed.ImageSharp.dll" TargetFrameworkVersion="v4.5" />
-
-    <Message Text="Signing CharLS.Managed.ImageSharp.dll (.NET 10.0)" />
+    <Message Text="Signing CharLS.Managed.ImageSharp.dll (.NET 10)" />
     <SignFile CertificateThumbprint="$(_CertificateThumbprint)" TimestampUrl="$(_TimestampUrl)" SigningTarget="$(OutputPath)..\$(Configuration)_net10.0\CharLS.Managed.ImageSharp.dll" TargetFrameworkVersion="v4.5" />
+
+    <Message Text="Signing CharLS.Managed.ImageSharp.dll (.NET 11)" />
+    <SignFile CertificateThumbprint="$(_CertificateThumbprint)" TimestampUrl="$(_TimestampUrl)" SigningTarget="$(OutputPath)..\$(Configuration)_net11.0\CharLS.Managed.ImageSharp.dll" TargetFrameworkVersion="v4.5" />
   </Target>
 
   <Target Name="SignPackage" AfterTargets="Pack" Condition="'$(MSBuildRuntimeType)'=='Full'">
