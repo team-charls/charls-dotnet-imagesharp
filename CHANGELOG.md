@@ -7,7 +7,24 @@
 
 All notable changes to this project will be documented in this file.
 
-The format is based on [Keep a Changelog](http://keepachangelog.com/) and this project adheres to [Semantic Versioning](http://semver.org/).
+The format is based on [Keep a Changelog](http://keepachangelog.com/) and
+this project adheres to [Semantic Versioning](http://semver.org/).
+
+## [0.6.0 - UNRELEASED]
+
+### Changed
+
+- Updated configuration to build with .NET SDK 11
+- Updated SixLabors.ImageSharp to v4.1.4.  
+
+### Added
+
+- Added support for .NET 10
+
+### Removed
+
+- Removed support for .NET 8 (out of support)
+- Removed support for .NET 9 (out of support)
 
 ## [0.5.0 - 2026-5-18]
 
@@ -18,7 +35,7 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/) and this p
 
 ### Added
 
-- Added support for .NET 10.0
+- Added support for .NET 10
 
 ## [0.4.1 - 2025-08-10]
 
