@@ -28,9 +28,10 @@ JPEG-LS files with the ImageSharp graphics library.
 
 ## How to use
 
-This codec extends the ImageSharp library, the first step is to install the 
+This codec extends the ImageSharp library, the first step is to install the
 ImageSharp NuGet package.
-Instructions can be found on the NuGet SixLabors.ImageSharp page: [![NuGet](https://img.shields.io/nuget/v/SixLabors.ImageSharp.svg)](https://www.nuget.org/packages/SixLabors.ImageSharp)
+Instructions can be found on the NuGet SixLabors.ImageSharp page:
+[![NuGet](https://img.shields.io/nuget/v/SixLabors.ImageSharp.svg)](https://www.nuget.org/packages/SixLabors.ImageSharp)
 
 CharLS.Managed.ImageSharp can be added to your C# project using the dotnet
 command line or the NuGet Package Manager in Visual Studio.
